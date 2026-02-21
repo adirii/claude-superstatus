@@ -1,0 +1,12 @@
+{
+  "lines": ["repo", "model", "worldclock"],
+  "separator": " │ ",
+  "worldclock": {
+    "cities": [
+      { "label": "Jerusalem", "tz": "Asia/Jerusalem",    "color": "#89dceb", "ansi": "cyan" },
+      { "label": "Odessa",    "tz": "Europe/Kiev",       "color": "#a6e3a1", "ansi": "green" },
+      { "label": "Winnipeg",  "tz": "America/Winnipeg",  "color": "#cba6f7", "ansi": "magenta" },
+      { "label": "NY",        "tz": "America/New_York",  "color": "#f9e2af", "ansi": "yellow" }
+    ]
+  }
+}
