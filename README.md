@@ -4,6 +4,8 @@ A fast, modular, zero-dependency statusline for [Claude Code](https://docs.anthr
 
 Replaces Claude Code's default status area with a customizable multi-line display showing repo info, model details, world clock, and anything else you want — powered by a simple component system.
 
+![superstatus in action](screenshot.png)
+
 ## Why superstatus?
 
 - **Zero dependencies** — pure Node.js, nothing to install via npm
@@ -14,13 +16,7 @@ Replaces Claude Code's default status area with a customizable multi-line displa
 - **Fast** — no frameworks, no bundlers, no startup overhead
 - **Auto-installer** — one command sets everything up, including `settings.json`
 
-## What it looks like
-
-```
-~/projects/myapp (main) ✅
-🧠 Opus │ Commits: 42 │ Claude Code 1.0.80
-Jerusalem 19:53 │ Odessa 18:53 │ Winnipeg 10:53 │ NY 12:53
-```
+## What it shows
 
 | Line | Component | What it shows |
 |------|-----------|---------------|
